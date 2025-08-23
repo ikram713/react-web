@@ -1,20 +1,20 @@
-import building from "../src/assets/building.svg";
-import construction from "../src/assets/construction.svg";
-import design from "../src/assets/design.svg";
-import document from "../src/assets/document.svg";
-import paint from "../src/assets/paint.svg";
-import support from "../src/assets/support.svg";
+import building from "../assets/building.svg";
+import construction from "../assets/construction.svg";
+import design from "../assets/design.svg";
+import document from "../assets/document.svg";
+import paint from "../assets/paint.svg";
+import support from "../assets/support.svg";
 
 import { IoDocumentTextSharp } from "react-icons/io5";
 import { MdOutlineDesignServices } from "react-icons/md";
 import { FaRegBuilding } from "react-icons/fa";
 import { FaSitemap } from "react-icons/fa";
 
-import client1 from "../src/assets/client1.png";
-import client2 from "../src/assets/client2.png";
-import client3 from "../src/assets/client3.png";
+import client1 from "../assets/client1.png";
+import client2 from "../assets/client2.png";
+import client3 from "../assets/client3.png";
 
-export const allservices = [
+export const allServices = [
   {
     icon: building,
     title: "BUILDING RENOVATION",

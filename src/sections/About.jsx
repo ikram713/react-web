@@ -49,6 +49,12 @@ const About = () => {
                 quasi dolores. Est nulla error amet adipisci maiores, illo quaerat ducimus eius temporibus eum incidunt aliquam doloremque praesentium,
                 autem commodi aut omnis, ex cum soluta. Esse, quod incidunt aspernatur fuga ea vero voluptates sint, amet fugit nesciunt earum blanditiis beatae et,
                 non labore laboriosam explicabo cupiditate rem nihil veniam! Quia.</p>
+                <motion.button
+                variants={zoomInVariants}
+                className="bg-yellow-500 hover:bg-white hover:text-black px-10 py-3 rounded-lg font-bold text-black ml-8 "
+                >
+                    READ MORE
+                </motion.button>
 
             </motion.div>
 
