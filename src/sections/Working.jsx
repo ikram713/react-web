@@ -1,16 +1,7 @@
 import React from "react";
 import { motion } from "framer-motion";
 import { slideUpVariants } from "./animation";
-import { FaRegCalendarCheck, FaRegClipboard, FaCheckCircle, FaSmile } from "react-icons/fa";
-
-// Example data (replace with your actual planning array)
-const planning = [
-  // eslint-disable-next-line no-undef
-  { title: "Step 1", desc: "Choose your service", icon: FaRegClipboard },
-  { title: "Step 2", desc: "Book an appointment", icon: FaRegCalendarCheck },
-  { title: "Step 3", desc: "Get confirmation", icon: FaCheckCircle },
-  { title: "Step 4", desc: "Enjoy the service", icon: FaSmile },
-];
+import { planning } from "./export"; 
 
 const Working = () => {
   return (
@@ -52,12 +43,12 @@ const Working = () => {
               variants={slideUpVariants}
               className="flex flex-col justify-center items-center gap-5 border-2 border-yellow-400 rounded-mg p-6"
             >
-                <div>
-                    <item.icon className="size-[80px] bg-yellow-500 hover:bg-black hover:fill-white p-4 rounded-full cursor-pointer" />
-                </div>
-                <h1 className="text-2xl font-bold uppercase ">{item.title}</h1>
-                <p className="text-[20px] text-center text-gray-600">{item.desc}</p>
-                
+              <div>
+                {/* render the icon */}
+                <item.icon className="size-[80px] bg-yellow-500 hover:bg-black hover:fill-white p-4 rounded-full cursor-pointer" />
+              </div>
+              <h1 className="text-2xl font-bold uppercase ">{item.title}</h1>
+              <p className="text-[20px] text-center text-gray-600">{item.about}</p>
             </motion.div>
           ))}
         </motion.div>

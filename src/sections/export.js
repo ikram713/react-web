@@ -97,7 +97,7 @@ export const clients = [
   },
   {
     image: client3,
-    name: "Sam Peterson",
+    name: "Sam Peter",
     about:
       "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas gravida cursus",
     post: "Builder",
