@@ -6,7 +6,7 @@ const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = React.useState(false);
 
   const toggleMenu = () => setIsMenuOpen(!isMenuOpen);
-  const  = () => setIsMenuOpen(false);
+  const closeMenu = () => setIsMenuOpen(false);
 
   const navItem = [
     { link: 'Home', path: 'home' },
