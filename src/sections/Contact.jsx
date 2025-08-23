@@ -5,7 +5,10 @@ import { slideUpVariants, zoomInVariants } from "./animation";
 const Contact = () => {
     return (
         <div id='contact' className="bg-white w-full ">
-        <div className="lg:w-[80%] w-[90%] mx-auto my-16 py-[60px] flex lg:flex-row flex-col-2 justify-between items-start gap-[50px]" id="about">
+        <div
+            id="about"
+            className="lg:w-[80%] w-[90%] mx-auto my-16 py-[60px] grid grid-cols-1 lg:grid-cols-2 md:grid-cols-2 gap-[50px]"
+>
             <motion.div
                 initial="hidden"
                 whileInView="visible"
